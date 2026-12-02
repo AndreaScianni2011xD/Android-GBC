@@ -1,0 +1,40 @@
+{
+  "_resourceType": "scene",
+  "id": "f5b09a29-01d8-4108-b832-6eb59de817cf",
+  "_index": 1,
+  "name": "Blue Screen of Death",
+  "backgroundId": "f047ff0e-58ad-49fc-bd2b-ec84fc1f7ab3",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf",
+    "6f6acf79-e32b-450c-93b1-0e0c2ac993cf"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_2",
+  "x": 320,
+  "y": 72,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "2d93eded-df45-47c8-b156-f9852dc0bbf9"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

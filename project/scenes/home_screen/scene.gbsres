@@ -1,0 +1,32 @@
+{
+  "_resourceType": "scene",
+  "id": "9910d1a7-b291-4671-81ad-03656b2e000a",
+  "_index": 2,
+  "name": "Home Screen",
+  "backgroundId": "bee23bb6-458b-4e1c-9496-f85e5430ecd4",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "93eeb969-9c54-44d3-a0f8-7036bf03194c",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_3",
+  "x": 496,
+  "y": 72,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "fdfcb34b-e889-4d0e-9520-2b0d07c609b5",
+  "name": "notimplemented",
+  "symbol": "bg_black_copia_0",
+  "tileColors": "",
+  "filename": "notimplemented.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

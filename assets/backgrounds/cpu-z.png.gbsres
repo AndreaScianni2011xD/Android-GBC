@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "612eb43f-8121-4eba-9847-72aed07070d2",
+  "name": "cpu-z",
+  "symbol": "bg_launcher_copia",
+  "tileColors": "",
+  "filename": "cpu-z.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}
